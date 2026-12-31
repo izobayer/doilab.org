@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en" data-light="day">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DAMAC Holdings Ltd</title>
+<meta name="description" content="DAMAC Holdings Ltd develops homes, offices and mixed-use towers, and builds jointly with landowners.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#eff1f2">
+<link rel="icon" type="image/png" href="./assets/favicon.png">
+<link rel="preload" href="./assets/marcellus.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./style.css">
+<script>
+(function(){var s;try{s=localStorage.getItem('dh-light')}catch(e){}
+if(s!=='day'&&s!=='night'){var h=(new Date().getUTCHours()+6)%24;s=(h>=6&&h<18)?'day':'night'}
+document.documentElement.dataset.light=s})();
+</script>
+<script src="./app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<p class="preview-bar">Design preview by DOI Lab Bangladesh. This is not an official company website.</p>
+
+<header class="top">
+  <a class="brand" href="#top" aria-label="DAMAC Holdings Ltd, home">
+    <span class="logo day"><img src="./assets/mark-day.png" alt="" width="126" height="268"><img src="./assets/word-day.png" alt="" width="410" height="103"></span>
+    <span class="logo night"><img src="./assets/mark-night.png" alt="" width="142" height="293"><img src="./assets/word-night.png" alt="" width="406" height="94"></span>
+  </a>
+  <button class="light" type="button" role="switch" aria-checked="false" aria-label="Night view">
+    <span>Day</span><i aria-hidden="true"></i><span>Night</span>
+  </button>
+  <button class="menu" type="button" aria-haspopup="dialog" aria-controls="drawer">Menu<i aria-hidden="true"></i></button>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="scene">
+    <img class="day" src="./assets/film/tower-day.webp" alt="River tower in daylight, a stepped tower with brass blades above a low skyline and water" width="1280" height="720" fetchpriority="high">
+    <img class="night" src="./assets/film/tower-night.webp" alt="River tower after dark with its crown lit" width="1280" height="720">
+    <video class="day" muted playsinline loop preload="none" data-hero="day" aria-hidden="true"></video>
+    <video class="night" muted playsinline loop preload="none" data-hero="night" aria-hidden="true"></video>
+  </div>
+  <div class="hero-text">
+    <h1><span>Building legacies.</span> <span>Shaping tomorrow.</span></h1>
+    <p>We develop homes, offices and mixed-use towers, and we build jointly with people who own the land.</p>
+    <div class="actions"><a class="btn" href="#projects">See the projects</a><a class="link" href="#landowners">Offer your land</a></div>
+  </div>
+</section>
+
+<section class="film" id="film">
+  <div class="stage" id="stage">
+    <video muted playsinline preload="none" data-clip="living" aria-label="Camera moving through a living room toward the balcony"></video>
+    <video muted playsinline preload="none" data-clip="lobby" aria-label="Camera moving across a double-height lobby in the evening"></video>
+    <video muted playsinline preload="none" data-clip="flats" aria-label="Camera rising past brick balconies"></video>
+    <video muted playsinline preload="none" data-clip="houses" aria-label="Camera moving along the pool between two houses at night"></video>
+    <button class="pause" type="button" id="pause">Pause</button>
+  </div>
+  <div class="reel" id="reel">
+    <div><h2>Inside</h2><button type="button" data-show="living">Living room</button><button type="button" data-show="lobby">Lobby in the evening</button></div>
+    <div><h2>Outside</h2><button type="button" data-show="flats">Balconies</button><button type="button" data-show="houses">Pool court at night</button></div>
+  </div>
+</section>
+
+<section class="company" id="company">
+  <figure class="scene tall">
+    <img class="day" src="./assets/detail-day.webp" alt="Brick piers and staggered balconies on an apartment building" width="1120" height="1400" loading="lazy">
+    <img class="night" src="./assets/detail-night.webp" alt="The same balconies in the evening" width="1120" height="1400" loading="lazy">
+  </figure>
+  <div>
+    <h2>A building is judged at noon and again at nine in the evening.</h2>
+    <p>In the day it has to handle heat, glare and rain. At night it has to be a place you want to come back to. We design for both, so every project on this site can be seen in both.</p>
+    <p>Use the switch at the top of the page to change the light.</p>
+    <dl class="what">
+      <div><dt>Homes</dt><dd>Apartments and houses with shade, cross-ventilation and usable balconies.</dd></div>
+      <div><dt>Offices</dt><dd>Floors that can be leased whole or divided, behind facades that keep the sun out.</dd></div>
+      <div><dt>Mixed use</dt><dd>Shops and public space at street level, homes and workplaces above.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="projects" id="projects">
+  <div class="head">
+    <h2>Projects</h2>
+    <div class="filter" role="group" aria-label="Filter projects">
+      <button type="button" data-f="all" aria-pressed="true">All</button>
+      <button type="button" data-f="homes" aria-pressed="false">Homes</button>
+      <button type="button" data-f="offices" aria-pressed="false">Offices</button>
+      <button type="button" data-f="mixed" aria-pressed="false">Mixed use</button>
+    </div>
+  </div>
+  <div class="grid" id="grid"></div>
+  <p class="note">These are concept designs. Final names, sites and prices will be published when each project is approved.</p>
+</section>
+
+<section class="land" id="landowners">
+  <div class="land-in">
+    <h2>You own the land. We build on it together.</h2>
+    <p class="lead">In a joint development you keep a share of the finished building in place of selling the plot. This is the usual order of work.</p>
+    <ol>
+      <li><h3>Tell us about the plot</h3><p>Send the location, size and width of the road in front.</p></li>
+      <li><h3>We check the papers and the site</h3><p>Ownership documents, land survey, soil test and what the rules allow there.</p></li>
+      <li><h3>We agree the shares in writing</h3><p>The split, the timetable and the specification go into one signed agreement.</p></li>
+      <li><h3>Design, approval and construction</h3><p>You see the drawings before they are submitted for approval.</p></li>
+      <li><h3>Handover</h3><p>You receive your share of the finished building with its papers.</p></li>
+    </ol>
+    <a class="btn" href="#contact" data-topic="land">Tell us about your plot</a>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div>
+    <h2>Contact</h2>
+    <dl class="details" id="details"></dl>
+  </div>
+  <form id="form" novalidate>
+    <fieldset class="topic">
+      <legend>What is this about?</legend>
+      <label><input type="radio" name="topic" value="buy" checked><span>Buying a home or office</span></label>
+      <label><input type="radio" name="topic" value="land"><span>Offering land</span></label>
+    </fieldset>
+    <div class="row">
+      <label>Your name<input name="name" autocomplete="name" required></label>
+      <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+    </div>
+    <div class="row" data-for="buy">
+      <label>Project<select name="project"><option>Not decided yet</option></select></label>
+    </div>
+    <div class="row" data-for="land" hidden>
+      <label>Plot location<input name="location"></label>
+      <label>Plot size in katha<input name="katha" type="number" min="0" step="0.5" inputmode="decimal"><small id="sft">1 katha is 720 sq ft</small></label>
+    </div>
+    <label>Message<textarea name="message" rows="4"></textarea></label>
+    <button class="btn" type="submit">Send enquiry</button>
+    <p class="status" id="status" role="status"></p>
+  </form>
+</section>
+</main>
+
+<footer>
+  <div class="art">
+    <img class="day" src="./assets/logo-day.webp" alt="DAMAC Holdings Ltd. Building legacies. Shaping tomorrow." width="758" height="470" loading="lazy">
+    <img class="night" src="./assets/logo-night.webp" alt="DAMAC Holdings Ltd. Building legacies. Shaping tomorrow." width="815" height="509" loading="lazy">
+  </div>
+  <div class="foot-social"><p>Follow us</p><ul class="social"></ul></div>
+  <div class="foot"><p>© <span id="year">2027</span> DAMAC Holdings Ltd</p><p>Website preview by <a href="https://doilab.org/">DOI Lab Bangladesh</a></p></div>
+</footer>
+
+<dialog id="drawer" aria-label="Menu">
+  <button class="shut" type="button">Close<i aria-hidden="true"></i></button>
+  <div class="search">
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg>
+    <input id="q" type="search" placeholder="Search projects" aria-label="Search projects" autocomplete="off">
+  </div>
+  <ul class="found" id="found" hidden></ul>
+  <nav id="nav" aria-label="Main">
+    <a href="#top">Home</a>
+    <details name="m"><summary>Company</summary><div><a href="#company">How we design</a><a href="#film">Inside and outside</a></div></details>
+    <details name="m"><summary>Projects</summary><div><a href="#projects" data-go="all">All projects</a><a href="#projects" data-go="homes">Homes</a><a href="#projects" data-go="offices">Offices</a><a href="#projects" data-go="mixed">Mixed use</a></div></details>
+    <a href="#landowners">Landowners</a>
+    <details name="m"><summary>Contact</summary><div><a href="#contact" data-topic="buy">Buying a home or office</a><a href="#contact" data-topic="land">Offering land</a></div></details>
+  </nav>
+  <div class="follow"><p>Follow us</p><ul class="social"></ul></div>
+</dialog>
+
+<dialog id="sheet" aria-labelledby="sheet-t"></dialog>
+</body>
+</html>
