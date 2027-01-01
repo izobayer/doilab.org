@@ -76,3 +76,10 @@ html[lang=bn] .hero-copy>p,html[lang=bn] .service-grid p,html[lang=bn] .steps p,
 .summary-doi-logo{width:30px;height:30px;object-fit:contain;flex-shrink:0}.summary-record .summary-doi-inline{align-items:center;gap:8px}
 
 body>footer.wrap>p{font-size:17px;line-height:1.9}body>footer.wrap>p>a{font-size:18px;font-weight:550}html[lang=bn] body>footer.wrap>p{font-size:19px}@media(max-width:650px){body>footer.wrap>p{font-size:16px;line-height:1.9}body>footer.wrap>p>a{font-size:17px}html[lang=bn] body>footer.wrap>p{font-size:18px}}
+
+/* Header quick contact: WhatsApp and call. Icons: Font Awesome Free 6.7.2 (CC BY 4.0). */
+.quick-contact{display:flex;gap:8px;margin-left:auto}.quick-contact a{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:0 13px;border-radius:10px;font-size:13px;font-weight:600;white-space:nowrap;transition:background .2s}.quick-contact svg{width:19px;height:19px;flex-shrink:0;fill:currentColor}.quick-contact .quick-call svg{width:15px;height:15px}.quick-whatsapp{background:#e3f5ea;color:#0b6b3a}.quick-whatsapp:hover{background:#cfeeda}.quick-whatsapp span{font-family:Arial,sans-serif}.quick-call{background:#edf1f3;color:#112d3b}.quick-call:hover{background:#dde5e9}.header .language-switch{margin-left:12px}
+@media(min-width:961px){.quick-call span{display:none}}
+@media(min-width:961px) and (max-width:1100px){.header .quick-contact a{padding:0 10px;font-size:12px}.header .language-switch{margin-right:16px}.header nav{gap:16px}}
+@media(max-width:960px){.header{flex-wrap:wrap;position:relative}.header .language-switch{margin-left:auto}.quick-contact{order:5;width:100%;margin:10px 0 4px}.quick-whatsapp{flex:2}.quick-call{flex:1}.quick-contact a{min-height:44px;font-size:14px}}
+@media(max-width:650px){.header nav{top:calc(100% + 6px);z-index:20}}
